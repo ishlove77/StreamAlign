@@ -18,6 +18,8 @@
 
 Accepted to **Findings of EMNLP 2026**.
 
+📄 **[Technical documentation](docs/TECHNICAL_DOCUMENTATION.md)** — acknowledgement for IITP project RS-2026-25524173, scope, environment, method, reproduction, evaluation, and limitations.
+
 This repository contains the **full StreamAlign stack**: the streaming speech
 tokenizer that aligns acoustic units to text as audio arrives (`streamASR`),
 and the speech language model trained on those units (`streamSLM`).
